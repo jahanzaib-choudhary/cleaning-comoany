@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "env": {
+    "NEXT_PUBLIC_FORMSPREE_ENDPOINT": "@next_public_formspree_endpoint",
+    "NEXT_PUBLIC_GOOGLE_MAPS_EMBED_URL": "@next_public_google_maps_embed_url",
+    "NEXT_PUBLIC_BOOKING_WEBHOOK_URL": "@next_public_booking_webhook_url"
+  }
+}
+
